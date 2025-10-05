@@ -1,2 +1,3 @@
 "# Git Practice" 
-"Gi?i thi?u: T“i l… <Ma Th? C?m Tiˆn>, MSSV <222760>." 
+"Gi?i thi?u: Tï¿½i lï¿½ <Ma Th? C?m Tiï¿½n>, MSSV <222760>." 
+confitct táº¡i main
